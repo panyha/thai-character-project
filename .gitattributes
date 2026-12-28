@@ -1,0 +1,4 @@
+*.jpg binary
+*.png binary
+*.pt binary
+*.ipynb linguist-documentation

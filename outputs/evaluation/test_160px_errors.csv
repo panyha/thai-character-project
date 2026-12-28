@@ -1,0 +1,8 @@
+﻿path,actual,predicted,score
+data/round2/162/be_008sg_5_18.jpg,ข,ม,0.9739
+data/round2/186/be_017sg_7_260.jpg,บ,น,0.9565
+data/round2/185/ce_001sg_2_94.jpg,น,ม,0.9284
+data/round2/164/bc_005sg_8_52.jpg,ค,ด,0.9261
+data/round2/170/bc_008sg_8_261.jpg,ช,ซ,0.7206
+data/round2/168/be_011sg_5_54.jpg,จ,ข,0.6828
+data/round2/171/bl_011tg_3_7.jpg,ซ,ช,0.6544

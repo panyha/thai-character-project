@@ -1,0 +1,14 @@
+{
+  "split": "test",
+  "size": 160,
+  "images": 1489,
+  "correct": 1482,
+  "accuracy": 0.9952988582941572,
+  "macro_f1_supported": 0.995266992924738,
+  "macro_f1_all": 0.931056219187658,
+  "classes_with_images": 29,
+  "classes_total": 31,
+  "images_per_second": 53.0,
+  "device": "cpu",
+  "torch": "2.16.0+cu132"
+}

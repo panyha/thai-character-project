@@ -1,0 +1,18 @@
+# ขยะจากระบบปฏิบัติการ
+__MACOSX/
+.DS_Store
+._*
+Thumbs.db
+desktop.ini
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+# ชุดภาพและรูปที่มีภาพจากชุดข้อมูล (ใช้ศึกษา/วิจัยได้ แต่ห้ามเผยแพร่)
+data/round2/
+outputs/**/*_errors.png
+# ผลการเทรนรอบใหม่ (ไฟล์ใหญ่ เก็บไว้ในเครื่อง)
+runs/
